@@ -1,0 +1,207 @@
+{
+  "hero": {
+    "id": "villa-8",
+    "reference": "8",
+    "small": "assets/villa-8.webp",
+    "large": "assets/villa-8.webp",
+    "alt": "Villa Aipim em Arraial d’Ajuda",
+    "width": 480,
+    "height": 640
+  },
+  "heroVideo": {
+    "poster": "assets/villa-8.webp"
+  },
+  "house": {
+    "id": "villa-2",
+    "reference": "2",
+    "small": "assets/villa-2.webp",
+    "large": "assets/villa-2.webp",
+    "alt": "Villa Aipim em Arraial d’Ajuda",
+    "width": 1080,
+    "height": 1440
+  },
+  "events": [
+    {
+      "id": "ambientes",
+      "name": "Conheça a Villa",
+      "category": "Ambientes",
+      "cover": {
+        "id": "villa-8",
+        "reference": "8",
+        "small": "assets/villa-8.webp",
+        "large": "assets/villa-8.webp",
+        "alt": "Villa Aipim em Arraial d’Ajuda",
+        "width": 480,
+        "height": 640
+      },
+      "photos": [
+        {
+          "id": "villa-8",
+          "reference": "8",
+          "small": "assets/villa-8.webp",
+          "large": "assets/villa-8.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "id": "villa-2",
+          "reference": "2",
+          "small": "assets/villa-2.webp",
+          "large": "assets/villa-2.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "id": "villa-5",
+          "reference": "5",
+          "small": "assets/villa-5.webp",
+          "large": "assets/villa-5.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 1080,
+          "height": 1440
+        },
+        {
+          "id": "villa-12",
+          "reference": "12",
+          "small": "assets/villa-12.webp",
+          "large": "assets/villa-12.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 360,
+          "height": 640
+        },
+        {
+          "id": "villa-13",
+          "reference": "13",
+          "small": "assets/villa-13.webp",
+          "large": "assets/villa-13.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 360,
+          "height": 640
+        },
+        {
+          "id": "villa-14",
+          "reference": "14",
+          "small": "assets/villa-14.webp",
+          "large": "assets/villa-14.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 640,
+          "height": 360
+        }
+      ]
+    },
+    {
+      "id": "celebracoes",
+      "name": "Celebrações na Villa",
+      "category": "Celebrações",
+      "cover": {
+        "id": "villa-11",
+        "reference": "11",
+        "small": "assets/villa-11.webp",
+        "large": "assets/villa-11.webp",
+        "alt": "Villa Aipim em Arraial d’Ajuda",
+        "width": 513,
+        "height": 640
+      },
+      "photos": [
+        {
+          "id": "villa-11",
+          "reference": "11",
+          "small": "assets/villa-11.webp",
+          "large": "assets/villa-11.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 513,
+          "height": 640
+        },
+        {
+          "id": "villa-9",
+          "reference": "9",
+          "small": "assets/villa-9.webp",
+          "large": "assets/villa-9.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 482,
+          "height": 640
+        },
+        {
+          "id": "villa-10",
+          "reference": "10",
+          "small": "assets/villa-10.webp",
+          "large": "assets/villa-10.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 518,
+          "height": 640
+        },
+        {
+          "id": "villa-2",
+          "reference": "2",
+          "small": "assets/villa-2.webp",
+          "large": "assets/villa-2.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    },
+    {
+      "id": "hospedagem",
+      "name": "Fique mais um pouco",
+      "category": "Hospedagem",
+      "cover": {
+        "id": "villa-6",
+        "reference": "6",
+        "small": "assets/villa-6.webp",
+        "large": "assets/villa-6.webp",
+        "alt": "Villa Aipim em Arraial d’Ajuda",
+        "width": 640,
+        "height": 640
+      },
+      "photos": [
+        {
+          "id": "villa-6",
+          "reference": "6",
+          "small": "assets/villa-6.webp",
+          "large": "assets/villa-6.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "villa-7",
+          "reference": "7",
+          "small": "assets/villa-7.webp",
+          "large": "assets/villa-7.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "id": "villa-5",
+          "reference": "5",
+          "small": "assets/villa-5.webp",
+          "large": "assets/villa-5.webp",
+          "alt": "Villa Aipim em Arraial d’Ajuda",
+          "width": 1080,
+          "height": 1440
+        }
+      ]
+    }
+  ],
+  "spaceVideos": [
+    {
+      "title": "Um passeio pela Villa",
+      "poster": "assets/villa-12.webp",
+      "code": "DglOQ93Bbv7"
+    },
+    {
+      "title": "Celebre em Arraial",
+      "poster": "assets/villa-13.webp",
+      "code": "DgYhFlrhur9"
+    },
+    {
+      "title": "A Villa ao anoitecer",
+      "poster": "assets/villa-14.webp",
+      "code": "Df-resKBWBh"
+    }
+  ]
+}
